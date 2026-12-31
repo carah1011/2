@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Letter to You 💌</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <canvas id="particles-canvas"></canvas>
+
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="letter.html" class="active">Letter</a>
+    <a href="wishes.html">Wishes</a>
+    <a href="fireworks.html">Finale</a>
+  </nav>
+
+  <div class="page">
+    <h1 class="title" style="margin-bottom: 30px;">A Letter From My Heart</h1>
+
+    <div class="letter-box">
+      <div class="typewriter" id="letterText"></div>
+    </div>
+
+    <a href="wishes.html" class="btn" style="margin-top: 40px;">My Wishes for You →</a>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    const letter = `My beautiful girlfriend,
+
+As we step into this brand new year, I just want you to know how deeply I love you.
+
+Every sunrise feels brighter because you're in my life. Every quiet moment becomes special when I think of your smile.
+
+Thank you for being my peace, my adventure, and my home.
+
+In 2027, I promise to love you even more — to hold your hand through every storm and dance with you under every star.
+
+You are, and always will be, the best part of my world.
+
+Forever yours,
+Your boyfriend ❤️`;
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const el = document.getElementById('letterText');
+      setTimeout(() => typeWriter(el, letter, 32), 600);
+    });
+  </script>
+</body>
+</html>
